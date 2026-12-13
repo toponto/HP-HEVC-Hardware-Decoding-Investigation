@@ -1,0 +1,146 @@
+PS> ffmpeg -hide_banner -loglevel verbose -hwaccel qsv -hwaccel_output_format qsv -c:v hevc_qsv -i "test_hevc_4k.mp4" -an -frames:v 100 -f null NUL
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'test_hevc_4k.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2mp41
+    encoder         : Lavf63.16.100
+  Duration: 00:00:30.00, start: 0.000000, bitrate: 12454 kb/s
+  Stream #0:0[0x1](und): Video: hevc (Main), 1 reference frame (hev1 / 0x31766568), yuv420p(tv, progressive, left), 3840x2160 [SAR 1:1 DAR 16:9], 12450 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.24.100 libx265
+[out#0/null @ [address removed]] No explicit maps, mapping streams automatically...
+[vost#0:0/wrapped_avframe @ [address removed]] Created video stream from input stream 0:0
+[QSV @ [address removed]] Defaulting child_device_type to AV_HWDEVICE_TYPE_D3D11VA for oneVPL.Please explicitly set child device type via "-init_hw_device" option if needed.
+[D3D11VA @ [address removed]] Selecting d3d11va adapter 0
+[D3D11VA @ [address removed]] Using device 8086:7d67 (Intel(R) Graphics).
+[QSV @ [address removed]] Use Intel(R) oneVPL to create MFX session, API version is 2.17, the required implementation version is 1.3
+[QSV @ [address removed]] Initialize MFX session: implementation version is 2.17
+Stream mapping:
+  Stream #0:0 -> #0:0 (hevc (hevc_qsv) -> wrapped_avframe (native))
+[vost#0:0/wrapped_avframe @ [address removed]] Starting thread...
+[vf#0:0 @ [address removed]] Starting thread...
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Starting thread...
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ [address removed]] Starting thread...
+Press [q] to stop, [?] for help
+[hevc_qsv @ [address removed]] Decoder: output is video memory surface
+[hevc_qsv @ [address removed]] Use Intel(R) oneVPL to create MFX session with the specified MFX loader
+[hevc_qsv @ [address removed]] Error querying IO surface: unsupported (-3)
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Error submitting packet to decoder: Function not implemented
+[hevc_qsv @ [address removed]] More data is required to decode header
+    Last message repeated 247 times
+[hevc_qsv @ [address removed]] Error querying IO surface: unsupported (-3)
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Error submitting packet to decoder: Function not implemented
+[hevc_qsv @ [address removed]] More data is required to decode header
+    Last message repeated 248 times
+[hevc_qsv @ [address removed]] Error querying IO surface: unsupported (-3)
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Error submitting packet to decoder: Function not implemented
+[hevc_qsv @ [address removed]] More data is required to decode header
+    Last message repeated 246 times
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ [address removed]] EOF while reading input
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ [address removed]] Terminating thread with success
+[hevc_qsv @ [address removed]] More data is required to decode header
+    Last message repeated 2 times
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoder thread received EOF packet
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Invalid argument
+[hevc_qsv @ [address removed]] video_get_buffer: image parameters invalid
+[hevc_qsv @ [address removed]] get_buffer() failed
+[hevc_qsv @ [address removed]] Too many errors when draining, this is a bug. Stop draining and force EOF.
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoding error: Internal bug, should not have happened
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decoder returned EOF, finishing
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Decode error rate 1 exceeds maximum 0.666667
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Task finished with error: Error number -1145393733 occurred
+[graph -1 input from stream 0:0 @ [address removed]] w:3840 h:2160 pixfmt:yuv420p tb:1/12800 fr:25/1 sar:1/1 csp:unknown range:tv alpha:unspecified chroma_loc:left
+[vist#0:0/hevc @ [address removed]] [dec:hevc_qsv @ [address removed]] Terminating thread with error: Error number -1145393733 occurred
+[vf#0:0 @ [address removed]] No filtered frames for output stream, trying to initialize anyway.
+Output #0, null, to 'NUL':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0(und): Video: wrapped_avframe, 1 reference frame, yuv420p(progressive), 3840x2160 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 25 fps, 12800 tbn (default)
+    Metadata:
+      encoder         : Lavc63.24.100 wrapped_avframe
+      handler_name    : VideoHandler
+[out#0/null @ [address removed]] Starting thread...
+[vf#0:0 @ [address removed]] Filtergraph returned EOF, finishing
+[vf#0:0 @ [address removed]] All consumers returned EOF
+[vost#0:0/wrapped_avframe @ [address removed]] [enc:wrapped_avframe @ [address removed]] Encoder thread received EOF
+[vost#0:0/wrapped_avframe @ [address removed]] Terminating thread with success
+[out#0/null @ [address removed]] All streams finished
+[out#0/null @ [address removed]] Terminating thread with success
+[vf#0:0 @ [address removed]] Terminating thread with success
+[out#0/null @ [address removed]] Output file #0 (NUL):
+[out#0/null @ [address removed]]   Output stream #0:0 (video): 0 frames encoded; 0 packets muxed (0 bytes);
+[out#0/null @ [address removed]]   Total: 0 packets (0 bytes) muxed
+[out#0/null @ [address removed]] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[out#0/null @ [address removed]] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)
+frame=    0 fps=0.0 q=0.0 Lsize=N/A time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.41
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ [address removed]] Input file #0 (test_hevc_4k.mp4):
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ [address removed]]   Input stream #0:0 (video): 750 packets read (46691077 bytes); 0 frames decoded; 25 decode errors;
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ [address removed]]   Total: 750 packets (46691077 bytes) demuxed
+[AVIOContext @ [address removed]] Statistics: 46737294 bytes read, 2 seeks
+Conversion failed!
+
+Exiting with exit code 69
